@@ -1,0 +1,30 @@
+{
+  "name": "playwrightpractice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test",
+    "webTests": "npx playwright test --grep @Web",
+    "apiTests": "npx playwright test --grep @API",
+    "safariNewConfig": "npx playwright test --config playwright.config1.js --project=safari_execution",
+    "cucumberregression": "npx cucumber-js --tags '@Validation' --retry 1 --exit --format html:cucumber-report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
+    "@cucumber/cucumber": "^12.9.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.11",
+    "allure": "^3.34.1",
+    "allure-playwright": "^3.16.0",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
